@@ -1,5 +1,5 @@
 {
-    "version": "2026-10-05T13.55.57",
+    "version": "2026-12-14T07.24.59",
     "description": "Community-created themes for Spicetify.",
     "homepage": "https://github.com/spicetify/spicetify-themes",
     "license": "MIT",
@@ -8,7 +8,7 @@
         "spotify": "extras/spotify"
     },
     "url": "https://github.com/spicetify/spicetify-themes/archive/master.zip",
-    "hash": "ae09fbafddc7d9692e17d9b445c1fd782b21f7da2ece74ac9143244489816154",
+    "hash": "f57cc7e6e3455fdcf071129dd3f5b08d7b09989efe6428c51f9d5167395864a0",
     "extract_dir": "spicetify-themes-master",
     "installer": {
         "script": [
